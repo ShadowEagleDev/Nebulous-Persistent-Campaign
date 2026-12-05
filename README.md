@@ -27,5 +27,5 @@ This mod is designed to be used alongside a Game Master (GM) running a campaign.
 * **Spacecraft & Hangars:** Due to how the engine assigns network IDs to strike craft in multiplayer lobbies, saved hangar states currently cause conflicts. Carriers will retain their hull/component damage and internal ammo reserves, but the strike craft themselves will NOT spawn if `PersistentFleet.save` file still has "CraftHangarState" blocks populated. These need to be removed for craft to spawn as per `.fleet` file.*
 * **Mirror Matches:** Bringing the exact same `.fleet` file as your opponent is supported. The mod specifically targets a combination of your Player Name and Ship key to ensure your battle damage doesn't apply to the enemy's identical ship. A consequence of this is that you NEED to keep the same ship key for mod to function, either by keeping to the same ship in ship editor, or by enforcing it manually
 
-## Steam Workshop link:
+## Steam Workshop link
 **https://steamcommunity.com/sharedfiles/filedetails/?id=3784080964**

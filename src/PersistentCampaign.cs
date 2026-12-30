@@ -20,6 +20,26 @@ namespace PersistentCampaign
         {
             Harmony harmony = new Harmony("nebulous.persistent-campaign");
             harmony.PatchAll();
+
+            Bundles.BundleManager.Instance.OnLoadedModsChanged += OnModsLoaded;
+
+            if (Bundles.BundleManager.IsInitialized)
+            {
+                OnModsLoaded();
+            }
+        }
+
+        private static void OnModsLoaded()
+        {
+            Debug.Log("CATALOG :: OnModsLoaded() triggered!");
+            try
+            {
+                CatalogDumper.DumpCatalog();
+            }
+            catch (Exception e)
+            {
+                Debug.LogError("CATALOG :: Outer exception calling DumpCatalog: " + e);
+            }
         }
 
         public void PreLoad() { }

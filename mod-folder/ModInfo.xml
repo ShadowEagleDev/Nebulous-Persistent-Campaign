@@ -1,8 +1,8 @@
 <?xml version="1.0"?>
 <ModInfo xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <ModName>Persistent Campaign Save Tools</ModName>
-  <ModDescription>Autosaves the skirmish match at the end(for host only), dumps the file into the save folder. Tries to load PersistentFleet.save from save folder at match start for every client (everyone needs the mod for syncing). </ModDescription>
-  <ModVer>0.1.3</ModVer>
+  <ModDescription>Autosaves the skirmish match at the end(for host only), dumps the file into the save folder. Tries to load PersistentFleet.save from save folder at match start for every client (everyone needs the mod for syncing). Also generates Saves/WarRoomCatalog.json file that has all hull/module/munition/craft data to use freely.</ModDescription>
+  <ModVer>0.2.0</ModVer>
   <Assemblies>
     <string>0Harmony.dll</string>
     <string>PersistentCampaign.dll</string>

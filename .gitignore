@@ -6,3 +6,4 @@ obj/
 lib/
 
 mod-folder/*.dll
+*.zip
